@@ -54,3 +54,6 @@ Si ispeziona l'interno del modello sull'epoca migliore mostrando prima immagine 
 5. Valutazione finale sul test set
 Si calcolano test_loss e test_acc sul modello ripristinato alla best_epoch, si raccolgono le previsioni e le etichette reali sull'intero test set e si costruisce la matrice di confusione 10x10.
 
+
+UTILIZZO AI
+Per quanto riguarda l'organizzazione del lavoro, l'AI è stata utile per mettere in piedi in fretta il workplace e avere una base operativa su cui testare la CNN senza perdere tempo sulle parti più ripetitive. Sul fronte delle metriche e dei grafici, invece, l'aiuto è stato utile ma fino a un certo punto: far calcolare al volo le metriche di controllo ha aiutato a verificare rapidamente se la rete girava, ma i grafici non uscivano sempre puliti o ben impaginati, capitava spesso che del testo si sovrapponesse o che le regole visive andassero riviste a mano, quindi la parte di rifinitura, verifica e interpretazione dei risultati è rimasta comunque in mano a noi.
