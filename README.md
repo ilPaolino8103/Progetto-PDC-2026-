@@ -4,10 +4,11 @@ Progetto in **PyTorch** dedicato alla classificazione di immagini del dataset **
 
 
 ## Struttura del progetto
-.
-├── Fashion-MNIST.ipynb          # Notebook principale con esperimenti, training e grafici
-├── README.md               # Documentazione del progetto
-└── data/                   # Cartella dataset a questo link puoi scaricare il dataset completo(https://www.kaggle.com/datasets/zalando-research/fashionmnist)
+
+Fashion-MNIST.ipynb          # Notebook principale con esperimenti, training e grafici
+README.md               # Documentazione del progetto
+
+
 
 DATASET
 
